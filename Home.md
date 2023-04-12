@@ -8,8 +8,7 @@ This work is developed as part of a infrastructure use case (IUC17) of the NFDI-
 
 |   **Date**   | **Topic** |
 |:------------:|:---------:|
-|  12.04.2023  |Creation/generation workflow|
-|  26.04.2023  |           |
+|  26.04.2023  | Creation/generation workflow |
 |  10.05.2023  |no meeting |
 
 Contact: a.azocar.guzman@fz-juelich.de
