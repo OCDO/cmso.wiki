@@ -8,10 +8,10 @@ This work is developed as part of a infrastructure use case (IUC17) of the NFDI-
 
 |   **Date**   | **Topic** |
 |:------------:|:---------:|
-|  26.04.2023  | Demo set-up |
-|  10.05.2023  |no meeting |
-|  24.05.2023  |no meeting |
-|  07.06.2023  |Creation/generation workflow |
-|  21.06.2023  |Stacking faults w/Mariano|
+|  05.07.2023  | MatWerk conference recap |
+|  19.07.2023  | Stacking Faults |
+|  02.08.2023  |  |
+|  16.08.2023  |  |
+|  30.08.2023  |  |
 
 Contact: a.azocar.guzman@fz-juelich.de
