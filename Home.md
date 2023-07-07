@@ -8,9 +8,8 @@ This work is developed as part of a infrastructure use case (IUC17) of the NFDI-
 
 |   **Date**   | **Topic** |
 |:------------:|:---------:|
-|  05.07.2023  | MatWerk conference recap |
-|  19.07.2023  | Stacking Faults |
-|  02.08.2023  |  |
+|  19.07.2023  | -no meeting- |
+|  02.08.2023  | Stacking Faults |
 |  16.08.2023  |  |
 |  30.08.2023  |  |
 
