@@ -3,7 +3,7 @@ This work is developed as part of a infrastructure use case (IUC17) of the NFDI-
 ***
 
 
-### Working meeting schedule:
+### Work meeting schedule:
 
 
 |   **Date**   | **Topic** |
