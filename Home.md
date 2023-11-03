@@ -9,8 +9,8 @@ This work is developed as part of a infrastructure use case (IUC17) of the NFDI-
 |   **Date**   | **Topic** |
 |:------------:|:---------:|
 |  25.10.2023  | Workflow description |
-|  08.11.2023  | Strategy overview IUC17 |
-|  22.11.2023  | Stacking Faults description  |
-|  06.12.2023  |  |
+|  08.11.2023  | fix milestones |
+|  22.11.2023  | Strategy overview IUC17 |
+|  06.12.2023  | Stacking Faults description |
 
 Contact: a.azocar.guzman@fz-juelich.de
