@@ -3,14 +3,9 @@ This work is developed as part of a infrastructure use case (IUC17) of the NFDI-
 ***
 
 
-### Work meeting schedule:
+### Online working meeting:
 
+First Wednesday of the month
+Time: 15:30 - 16:30
 
-|   **Date**   | **Topic** |
-|:------------:|:---------:|
-|  14.02.2024  | Status Update |
-|  28.02.2024  | Workflow description updates |
-|  13.03.2024  | no meeting: AHoD |
-|  27.03.2024  |  |
-
-Contact: a.azocar.guzman@fz-juelich.de
+Contact for Zoom link: a.azocar.guzman@fz-juelich.de
